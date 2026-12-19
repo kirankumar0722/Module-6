@@ -34,4 +34,4 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 <img width="550" height="128" alt="image" src="https://github.com/user-attachments/assets/efb919b2-c99e-4cd6-be89-00c64f07f618" />
 
 ## Result
-Successfully wrote To create two specific classes — `Beans` and `Mango`. Then, create a **generic function** that can accept any object and determine its **type** (Fruit or Vegetable) and **color**, using polymorphism.
+Successfully wrote a python program of two specific classes — `Beans` and `Mango`. Then, create a **generic function** that can accept any object and determine its **type** (Fruit or Vegetable) and **color**, using polymorphism.
