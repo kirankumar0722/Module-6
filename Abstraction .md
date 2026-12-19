@@ -39,5 +39,5 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 
 
 ## Result
-Successfully wrote To create an **abstract class** named `Shape` with an **abstract method** `calculate_area`, and implement this method in two subclasses: `Rectangle` and `Circle`.
+Successfully wrote an **abstract class** named `Shape` with an **abstract method** `calculate_area`, and implement this method in two subclasses: `Rectangle` and `Circle`.
 
