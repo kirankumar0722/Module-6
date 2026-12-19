@@ -32,5 +32,5 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 
 
 ## Result
-Successfully wrote To implement **Encapsulation** in Python by defining a class `Rectangle` with **private member variables** `__length` and `__breadth`.
+Successfully wrote a program to implement **Encapsulation** in Python by defining a class `Rectangle` with **private member variables** `__length` and `__breadth`.
 
