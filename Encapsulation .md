@@ -24,6 +24,13 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 
 ## 💻 Program
 
+<img width="633" height="302" alt="Screenshot 2026-12-19 230452" src="https://github.com/user-attachments/assets/6288451f-15fe-4804-8abe-f2ea3f03958b" />
+
+
 ## Output
+<img width="542" height="81" alt="image" src="https://github.com/user-attachments/assets/dc5b75e2-e323-476d-9bad-2c8a1ba230e0" />
+
 
 ## Result
+Successfully wrote To implement **Encapsulation** in Python by defining a class `Rectangle` with **private member variables** `__length` and `__breadth`.
+
