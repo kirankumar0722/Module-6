@@ -30,6 +30,14 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 
 ## 💻 Program
 
+<img width="792" height="547" alt="Screenshot 2026-12-19 230302" src="https://github.com/user-attachments/assets/0c58a434-687b-483f-a38b-cf16163cae0f" />
+
+
 ## Output
 
+<img width="547" height="77" alt="image" src="https://github.com/user-attachments/assets/bbcb42b8-5df9-42ef-91d6-5c047a73937a" />
+
+
 ## Result
+Successfully wrote To create an **abstract class** named `Shape` with an **abstract method** `calculate_area`, and implement this method in two subclasses: `Rectangle` and `Circle`.
+
